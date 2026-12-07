@@ -3,7 +3,6 @@ const fs = require('fs');
 const CLAN = 'AccessBristol';
 const LEADERBOARD_URL = `https://www.codewars.com/users/leaderboard/clan?clan=${encodeURIComponent(CLAN)}`;
 
-// Load persistent cache of kataId -> rank (e.g. -8, -7, -6) so we don't re-fetch known katas
 let kataRankCache = {};
 if (fs.existsSync('kata-ranks.json')) {
   try {
@@ -30,7 +29,18 @@ async function getKataRank(kataId) {
 }
 
 async function getKyuBreakdown(username) {
-  const counts = { '8 kyu': 0, '7 kyu': 0, '6 kyu': 0, '5 kyu': 0, '4 kyu': 0, '3 kyu': 0, '2 kyu': 0, '1 kyu': 0, 'dan': 0 };
+  const counts = {
+    '8 kyu': 0,
+    '7 kyu': 0,
+    '6 kyu': 0,
+    '5 kyu': 0,
+    '4 kyu': 0,
+    '3 kyu': 0,
+    '2 kyu': 0,
+    '1 kyu': 0,
+    'dan': 0
+  };
+
   try {
     const firstRes = await fetch(`https://www.codewars.com/api/v1/users/${encodeURIComponent(username)}/code-challenges/completed?page=0`);
     if (!firstRes.ok) return counts;
@@ -46,7 +56,6 @@ async function getKyuBreakdown(username) {
       }
     }
 
-    // Look up ranks in batches of 10 to stay fast and polite to Codewars API
     for (let i = 0; i < challenges.length; i += 10) {
       const batch = challenges.slice(i, i + 10);
       const ranks = await Promise.all(batch.map(c => getKataRank(c.id)));
