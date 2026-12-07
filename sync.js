@@ -3,7 +3,32 @@ const fs = require('fs');
 const CLAN = 'AccessBristol';
 const LEADERBOARD_URL = `https://www.codewars.com/users/leaderboard/clan?clan=${encodeURIComponent(CLAN)}`;
 
-// Fetch completed katas (up to 3 pages / 600 katas) to tally exact kyu breakdown
+// Load persistent cache of kataId -> rank (e.g. -8, -7, -6) so we don't re-fetch known katas
+let kataRankCache = {};
+if (fs.existsSync('kata-ranks.json')) {
+  try {
+    kataRankCache = JSON.parse(fs.readFileSync('kata-ranks.json', 'utf8'));
+  } catch (e) {
+    kataRankCache = {};
+  }
+}
+
+async function getKataRank(kataId) {
+  if (kataRankCache[kataId] !== undefined) {
+    return kataRankCache[kataId];
+  }
+  try {
+    const res = await fetch(`https://www.codewars.com/api/v1/code-challenges/${encodeURIComponent(kataId)}`);
+    if (!res.ok) return null;
+    const data = await res.json();
+    const rankId = data.rank?.id ?? null; // e.g. -8 for 8 kyu, -7 for 7 kyu, 1 for 1 dan
+    kataRankCache[kataId] = rankId;
+    return rankId;
+  } catch (e) {
+    return null;
+  }
+}
+
 async function getKyuBreakdown(username) {
   const counts = { '8 kyu': 0, '7 kyu': 0, '6 kyu': 0, '5 kyu': 0, '4 kyu': 0, '3 kyu': 0, '2 kyu': 0, '1 kyu': 0, 'dan': 0 };
   try {
@@ -21,14 +46,18 @@ async function getKyuBreakdown(username) {
       }
     }
 
-    for (const c of challenges) {
-      // Some older challenges lack rank metadata; skip or bucket safely
-      if (!c.rank) continue;
-      if (c.rank > 0) {
-        counts['dan']++;
-      } else {
-        const label = `${Math.abs(c.rank)} kyu`;
-        if (counts[label] !== undefined) counts[label]++;
+    // Look up ranks in batches of 10 to stay fast and polite to Codewars API
+    for (let i = 0; i < challenges.length; i += 10) {
+      const batch = challenges.slice(i, i + 10);
+      const ranks = await Promise.all(batch.map(c => getKataRank(c.id)));
+      for (const r of ranks) {
+        if (!r) continue;
+        if (r > 0) {
+          counts['dan']++;
+        } else {
+          const label = `${Math.abs(r)} kyu`;
+          if (counts[label] !== undefined) counts[label]++;
+        }
       }
     }
   } catch (e) {
@@ -87,12 +116,13 @@ async function run() {
   const now = new Date();
   const today = now.toISOString().split('T')[0];
 
-  const latestPayload = {
+  fs.writeFileSync('latest.json', JSON.stringify({
     clan: CLAN,
     updatedAt: now.toISOString(),
     members
-  };
-  fs.writeFileSync('latest.json', JSON.stringify(latestPayload, null, 2));
+  }, null, 2));
+
+  fs.writeFileSync('kata-ranks.json', JSON.stringify(kataRankCache, null, 2));
 
   let history = {};
   if (fs.existsSync('history.json')) {
@@ -109,7 +139,7 @@ async function run() {
   for (const d of sortedDates) trimmedHistory[d] = history[d];
 
   fs.writeFileSync('history.json', JSON.stringify(trimmedHistory, null, 2));
-  console.log(`Saved latest.json (with kyu breakdowns) and updated history.json for ${today}`);
+  console.log(`Saved latest.json, kata-ranks.json, and history.json for ${today}`);
 }
 
 run().catch(err => {
