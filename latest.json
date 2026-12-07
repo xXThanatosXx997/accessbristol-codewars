@@ -1,42 +1,86 @@
 {
   "clan": "AccessBristol",
-  "updatedAt": "2026-12-07T13:50:45.321Z",
+  "updatedAt": "2026-12-07T14:45:29.512Z",
   "members": [
     {
       "username": "DawnPneedsausername",
       "name": "Dawn",
-      "honor": 1569,
+      "honor": 1585,
       "rank": "3 kyu",
       "rankColor": "blue",
-      "totalCompleted": 366,
-      "topLanguage": "python"
+      "totalCompleted": 371,
+      "topLanguage": "python",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "charlie.elkington",
       "name": "charlie.elkington",
-      "honor": 195,
+      "honor": 211,
       "rank": "6 kyu",
       "rankColor": "yellow",
-      "totalCompleted": 39,
-      "topLanguage": "python"
+      "totalCompleted": 44,
+      "topLanguage": "python",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "maxdigital",
       "name": "maxdigital",
-      "honor": 126,
+      "honor": 134,
       "rank": "6 kyu",
       "rankColor": "yellow",
-      "totalCompleted": 39,
-      "topLanguage": "python"
+      "totalCompleted": 40,
+      "topLanguage": "python",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "Red Hot Sol - Solomon",
       "name": "Red Hot Sol - Solomon",
-      "honor": 84,
+      "honor": 86,
       "rank": "7 kyu",
       "rankColor": "white",
-      "totalCompleted": 32,
-      "topLanguage": "python"
+      "totalCompleted": 33,
+      "topLanguage": "python",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "OliverClaridge",
@@ -45,7 +89,18 @@
       "rank": "7 kyu",
       "rankColor": "white",
       "totalCompleted": 19,
-      "topLanguage": "python"
+      "topLanguage": "python",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "iteoluwashomade582-cyber",
@@ -54,7 +109,18 @@
       "rank": "7 kyu",
       "rankColor": "white",
       "totalCompleted": 13,
-      "topLanguage": "python"
+      "topLanguage": "python",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "APeepnis",
@@ -63,7 +129,18 @@
       "rank": "7 kyu",
       "rankColor": "white",
       "totalCompleted": 9,
-      "topLanguage": "python"
+      "topLanguage": "python",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "Shingle_Giggleson",
@@ -72,7 +149,18 @@
       "rank": "7 kyu",
       "rankColor": "white",
       "totalCompleted": 13,
-      "topLanguage": "python"
+      "topLanguage": "python",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "sign_in",
@@ -81,7 +169,18 @@
       "rank": "8 kyu",
       "rankColor": "white",
       "totalCompleted": 14,
-      "topLanguage": "python"
+      "topLanguage": "python",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "qrrek - stanley ",
@@ -90,7 +189,18 @@
       "rank": "8 kyu",
       "rankColor": "white",
       "totalCompleted": 7,
-      "topLanguage": "python"
+      "topLanguage": "python",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "TryfonDam",
@@ -99,7 +209,18 @@
       "rank": "8 kyu",
       "rankColor": "white",
       "totalCompleted": 6,
-      "topLanguage": "csharp"
+      "topLanguage": "csharp",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "Rebuild3",
@@ -108,7 +229,18 @@
       "rank": "8 kyu",
       "rankColor": "white",
       "totalCompleted": 1,
-      "topLanguage": "csharp"
+      "topLanguage": "csharp",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "kieran014-acc",
@@ -117,7 +249,18 @@
       "rank": "8 kyu",
       "rankColor": "white",
       "totalCompleted": 0,
-      "topLanguage": "-"
+      "topLanguage": "-",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "Logan Smith ",
@@ -126,7 +269,18 @@
       "rank": "8 kyu",
       "rankColor": "white",
       "totalCompleted": 0,
-      "topLanguage": "-"
+      "topLanguage": "-",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     },
     {
       "username": "victrix12345",
@@ -135,7 +289,18 @@
       "rank": "8 kyu",
       "rankColor": "white",
       "totalCompleted": 0,
-      "topLanguage": "-"
+      "topLanguage": "-",
+      "kyuBreakdown": {
+        "8 kyu": 0,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
     }
   ]
 }
