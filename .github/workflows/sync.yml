@@ -1,0 +1,29 @@
+name: Sync AccessBristol Codewars Clan
+
+on:
+  schedule:
+    - cron: '0 */4 * * *' # Runs automatically every 4 hours
+  workflow_dispatch:      # Adds a manual "Run workflow" button in GitHub
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch Codewars Clan Data
+        run: node sync.js
+
+      - name: Commit updated JSON files
+        run: |
+          git config user.name "Codewars Sync Bot"
+          git config user.email "actions@github.com"
+          git add latest.json history.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Update clan stats"
+          git push
