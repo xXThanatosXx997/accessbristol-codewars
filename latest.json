@@ -1,6 +1,6 @@
 {
   "clan": "AccessBristol",
-  "updatedAt": "2026-12-07T14:45:29.512Z",
+  "updatedAt": "2026-12-07T14:48:34.754Z",
   "members": [
     {
       "username": "DawnPneedsausername",
@@ -25,10 +25,10 @@
     {
       "username": "charlie.elkington",
       "name": "charlie.elkington",
-      "honor": 211,
+      "honor": 213,
       "rank": "6 kyu",
       "rankColor": "yellow",
-      "totalCompleted": 44,
+      "totalCompleted": 45,
       "topLanguage": "python",
       "kyuBreakdown": {
         "8 kyu": 0,
