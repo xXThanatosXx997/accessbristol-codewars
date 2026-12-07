@@ -2,8 +2,8 @@ name: Sync AccessBristol Codewars Clan
 
 on:
   schedule:
-    - cron: '0 */4 * * *' # Runs automatically every 4 hours
-  workflow_dispatch:      # Adds a manual "Run workflow" button in GitHub
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
 
 jobs:
   sync:
@@ -24,6 +24,6 @@ jobs:
         run: |
           git config user.name "Codewars Sync Bot"
           git config user.email "actions@github.com"
-          git add latest.json history.json
+          git add latest.json history.json kata-ranks.json
           git diff --quiet && git diff --staged --quiet || git commit -m "Update clan stats"
           git push
