@@ -1,0 +1,141 @@
+{
+  "clan": "AccessBristol",
+  "updatedAt": "2026-12-07T13:50:45.321Z",
+  "members": [
+    {
+      "username": "DawnPneedsausername",
+      "name": "Dawn",
+      "honor": 1569,
+      "rank": "3 kyu",
+      "rankColor": "blue",
+      "totalCompleted": 366,
+      "topLanguage": "python"
+    },
+    {
+      "username": "charlie.elkington",
+      "name": "charlie.elkington",
+      "honor": 195,
+      "rank": "6 kyu",
+      "rankColor": "yellow",
+      "totalCompleted": 39,
+      "topLanguage": "python"
+    },
+    {
+      "username": "maxdigital",
+      "name": "maxdigital",
+      "honor": 126,
+      "rank": "6 kyu",
+      "rankColor": "yellow",
+      "totalCompleted": 39,
+      "topLanguage": "python"
+    },
+    {
+      "username": "Red Hot Sol - Solomon",
+      "name": "Red Hot Sol - Solomon",
+      "honor": 84,
+      "rank": "7 kyu",
+      "rankColor": "white",
+      "totalCompleted": 32,
+      "topLanguage": "python"
+    },
+    {
+      "username": "OliverClaridge",
+      "name": "Oliver",
+      "honor": 77,
+      "rank": "7 kyu",
+      "rankColor": "white",
+      "totalCompleted": 19,
+      "topLanguage": "python"
+    },
+    {
+      "username": "iteoluwashomade582-cyber",
+      "name": "iteoluwashomade582-cyber",
+      "honor": 66,
+      "rank": "7 kyu",
+      "rankColor": "white",
+      "totalCompleted": 13,
+      "topLanguage": "python"
+    },
+    {
+      "username": "APeepnis",
+      "name": "Aaron P",
+      "honor": 56,
+      "rank": "7 kyu",
+      "rankColor": "white",
+      "totalCompleted": 9,
+      "topLanguage": "python"
+    },
+    {
+      "username": "Shingle_Giggleson",
+      "name": "Shingle_Giggleson",
+      "honor": 44,
+      "rank": "7 kyu",
+      "rankColor": "white",
+      "totalCompleted": 13,
+      "topLanguage": "python"
+    },
+    {
+      "username": "sign_in",
+      "name": "sign_in",
+      "honor": 28,
+      "rank": "8 kyu",
+      "rankColor": "white",
+      "totalCompleted": 14,
+      "topLanguage": "python"
+    },
+    {
+      "username": "qrrek - stanley ",
+      "name": "qrrek - stanley ",
+      "honor": 14,
+      "rank": "8 kyu",
+      "rankColor": "white",
+      "totalCompleted": 7,
+      "topLanguage": "python"
+    },
+    {
+      "username": "TryfonDam",
+      "name": "TryfonDam",
+      "honor": 12,
+      "rank": "8 kyu",
+      "rankColor": "white",
+      "totalCompleted": 6,
+      "topLanguage": "csharp"
+    },
+    {
+      "username": "Rebuild3",
+      "name": "Robert Cameron",
+      "honor": 8,
+      "rank": "8 kyu",
+      "rankColor": "white",
+      "totalCompleted": 1,
+      "topLanguage": "csharp"
+    },
+    {
+      "username": "kieran014-acc",
+      "name": "kieran014-acc",
+      "honor": 1,
+      "rank": "8 kyu",
+      "rankColor": "white",
+      "totalCompleted": 0,
+      "topLanguage": "-"
+    },
+    {
+      "username": "Logan Smith ",
+      "name": "Logan Alexander",
+      "honor": 1,
+      "rank": "8 kyu",
+      "rankColor": "white",
+      "totalCompleted": 0,
+      "topLanguage": "-"
+    },
+    {
+      "username": "victrix12345",
+      "name": "victrix12345",
+      "honor": 1,
+      "rank": "8 kyu",
+      "rankColor": "white",
+      "totalCompleted": 0,
+      "topLanguage": "-"
+    }
+  ]
+}
