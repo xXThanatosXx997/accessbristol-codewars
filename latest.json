@@ -1,19 +1,19 @@
 {
   "clan": "AccessBristol",
-  "updatedAt": "2026-12-08T04:42:04.107Z",
+  "updatedAt": "2026-12-08T19:52:45.298Z",
   "members": [
     {
       "username": "DawnPneedsausername",
       "name": "Dawn",
-      "honor": 1605,
+      "honor": 1647,
       "rank": "3 kyu",
       "rankColor": "blue",
-      "totalCompleted": 378,
+      "totalCompleted": 390,
       "topLanguage": "python",
       "kyuBreakdown": {
-        "8 kyu": 209,
-        "7 kyu": 108,
-        "6 kyu": 47,
+        "8 kyu": 211,
+        "7 kyu": 115,
+        "6 kyu": 50,
         "5 kyu": 9,
         "4 kyu": 3,
         "3 kyu": 1,
@@ -203,6 +203,26 @@
       }
     },
     {
+      "username": "FinRundle",
+      "name": "FinRundle",
+      "honor": 14,
+      "rank": "8 kyu",
+      "rankColor": "white",
+      "totalCompleted": 7,
+      "topLanguage": "csharp",
+      "kyuBreakdown": {
+        "8 kyu": 7,
+        "7 kyu": 0,
+        "6 kyu": 0,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
+    },
+    {
       "username": "qrrek - stanley ",
       "name": "qrrek - stanley ",
       "honor": 14,
@@ -232,26 +252,6 @@
       "topLanguage": "csharp",
       "kyuBreakdown": {
         "8 kyu": 6,
-        "7 kyu": 0,
-        "6 kyu": 0,
-        "5 kyu": 0,
-        "4 kyu": 0,
-        "3 kyu": 0,
-        "2 kyu": 0,
-        "1 kyu": 0,
-        "dan": 0
-      }
-    },
-    {
-      "username": "FinRundle",
-      "name": "FinRundle",
-      "honor": 10,
-      "rank": "8 kyu",
-      "rankColor": "white",
-      "totalCompleted": 5,
-      "topLanguage": "csharp",
-      "kyuBreakdown": {
-        "8 kyu": 5,
         "7 kyu": 0,
         "6 kyu": 0,
         "5 kyu": 0,
