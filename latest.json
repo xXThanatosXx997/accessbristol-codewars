@@ -1,6 +1,6 @@
 {
   "clan": "AccessBristol",
-  "updatedAt": "2026-12-18T10:09:24.126Z",
+  "updatedAt": "2026-12-18T17:00:24.784Z",
   "members": [
     {
       "username": "DawnPneedsausername",
@@ -23,6 +23,26 @@
       }
     },
     {
+      "username": "Rebuild3",
+      "name": "Robert Cameron",
+      "honor": 433,
+      "rank": "5 kyu",
+      "rankColor": "yellow",
+      "totalCompleted": 40,
+      "topLanguage": "csharp",
+      "kyuBreakdown": {
+        "8 kyu": 15,
+        "7 kyu": 6,
+        "6 kyu": 10,
+        "5 kyu": 3,
+        "4 kyu": 6,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
+    },
+    {
       "username": "Big Joel",
       "name": "Big Joel",
       "honor": 404,
@@ -39,26 +59,6 @@
         "3 kyu": 0,
         "2 kyu": 0,
         "1 kyu": 1,
-        "dan": 0
-      }
-    },
-    {
-      "username": "Rebuild3",
-      "name": "Robert Cameron",
-      "honor": 369,
-      "rank": "5 kyu",
-      "rankColor": "yellow",
-      "totalCompleted": 38,
-      "topLanguage": "csharp",
-      "kyuBreakdown": {
-        "8 kyu": 15,
-        "7 kyu": 6,
-        "6 kyu": 10,
-        "5 kyu": 3,
-        "4 kyu": 4,
-        "3 kyu": 0,
-        "2 kyu": 0,
-        "1 kyu": 0,
         "dan": 0
       }
     },
