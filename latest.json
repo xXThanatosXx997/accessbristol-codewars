@@ -1,6 +1,6 @@
 {
   "clan": "AccessBristol",
-  "updatedAt": "2026-12-21T02:56:03.532Z",
+  "updatedAt": "2026-12-21T11:19:01.672Z",
   "members": [
     {
       "username": "DawnPneedsausername",
@@ -143,6 +143,26 @@
       }
     },
     {
+      "username": "Red Hot Sol - Solomon",
+      "name": "Red Hot Sol - Solomon",
+      "honor": 138,
+      "rank": "6 kyu",
+      "rankColor": "yellow",
+      "totalCompleted": 41,
+      "topLanguage": "python",
+      "kyuBreakdown": {
+        "8 kyu": 33,
+        "7 kyu": 7,
+        "6 kyu": 1,
+        "5 kyu": 0,
+        "4 kyu": 0,
+        "3 kyu": 0,
+        "2 kyu": 0,
+        "1 kyu": 0,
+        "dan": 0
+      }
+    },
+    {
       "username": "logans kebab shop",
       "name": "logans kebab shop",
       "honor": 130,
@@ -154,26 +174,6 @@
         "8 kyu": 22,
         "7 kyu": 10,
         "6 kyu": 2,
-        "5 kyu": 0,
-        "4 kyu": 0,
-        "3 kyu": 0,
-        "2 kyu": 0,
-        "1 kyu": 0,
-        "dan": 0
-      }
-    },
-    {
-      "username": "Red Hot Sol - Solomon",
-      "name": "Red Hot Sol - Solomon",
-      "honor": 130,
-      "rank": "6 kyu",
-      "rankColor": "yellow",
-      "totalCompleted": 40,
-      "topLanguage": "python",
-      "kyuBreakdown": {
-        "8 kyu": 33,
-        "7 kyu": 7,
-        "6 kyu": 0,
         "5 kyu": 0,
         "4 kyu": 0,
         "3 kyu": 0,
