@@ -1,6 +1,6 @@
 {
   "clan": "AccessBristol",
-  "updatedAt": "2027-01-01T01:00:00.496Z",
+  "updatedAt": "2027-01-01T11:56:55.178Z",
   "members": [
     {
       "username": "DawnPneedsausername",
@@ -145,15 +145,15 @@
     {
       "username": "Red Hot Sol - Solomon",
       "name": "Red Hot Sol - Solomon",
-      "honor": 158,
+      "honor": 166,
       "rank": "6 kyu",
       "rankColor": "yellow",
-      "totalCompleted": 45,
+      "totalCompleted": 46,
       "topLanguage": "python",
       "kyuBreakdown": {
         "8 kyu": 33,
         "7 kyu": 9,
-        "6 kyu": 3,
+        "6 kyu": 4,
         "5 kyu": 0,
         "4 kyu": 0,
         "3 kyu": 0,
